@@ -1,19 +1,33 @@
 <h3 align="left">Idil Haq Al Farisi</h3>
 
-<p align="left"><strong>Software Developer | Indonesia</strong></p>
+<p align="left"><strong>Software Developer | Cybersecurity & Machine Learning | Indonesia</strong></p>
 
 <p align="left">
-  Software Developer focused on building reliable, scalable, and maintainable software.
+  I build web applications and explore cybersecurity through network intrusion detection
+  and MQTT anomaly detection projects.
 </p>
 
-<h3 align="left">Technical Skills</h3>
+<h3 align="left">Featured Projects</h3>
+<p align="left">
+  <a href="https://github.com/IdilHaqAlFarisi/intrusion-detection-nslkdd"><strong>Network Intrusion Detection (NSL-KDD)</strong></a>
+  — Decision Tree-based network traffic classification with pre-pruning and model evaluation.
+</p>
+<p align="left">
+  <a href="https://github.com/IdilHaqAlFarisi/mqtt-isolation-forest"><strong>MQTT Anomaly Detection</strong></a>
+  — Semi-supervised anomaly detection for MQTT traffic using Isolation Forest.
+</p>
+<p align="left">
+  <a href="https://github.com/IdilHaqAlFarisi/ecosteps-web"><strong>Ecosteps</strong></a>
+  — A React and TypeScript frontend with a Go backend; deployment configuration is in
+  <a href="https://github.com/IdilHaqAlFarisi/ecosteps-infra-swarm">Ecosteps Infrastructure</a>.
+</p>
 
-<h3 align="left">Programming Languages</h3>
+<h3 align="left">Technologies</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,python,go,js,ts,java" height="35" />
 </p>
 
-<h3 align="left">Frameworks & Technologies</h3>
+<h3 align="left">Development Technologies</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nodejs,docker" height="35" />
 </p>
@@ -25,7 +39,7 @@
 
 <h3 align="left">Areas of Interest</h3>
 <p align="left">
-  Web Development · Software Engineering · Cybersecurity · DevOps
+  Cybersecurity · Network Intrusion Detection · Machine Learning · Web Development · DevOps
 </p>
 
 <h3 align="left">Connect With Me</h3>
