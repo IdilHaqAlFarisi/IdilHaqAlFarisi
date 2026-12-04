@@ -3,23 +3,7 @@
 <p align="left"><strong>Software Developer | Cybersecurity & Machine Learning | Indonesia</strong></p>
 
 <p align="left">
-  I build web applications and explore cybersecurity through network intrusion detection
-  and MQTT anomaly detection projects.
-</p>
-
-<h3 align="left">Featured Projects</h3>
-<p align="left">
-  <a href="https://github.com/IdilHaqAlFarisi/intrusion-detection-nslkdd"><strong>Network Intrusion Detection (NSL-KDD)</strong></a>
-  — Decision Tree-based network traffic classification with pre-pruning and model evaluation.
-</p>
-<p align="left">
-  <a href="https://github.com/IdilHaqAlFarisi/mqtt-isolation-forest"><strong>MQTT Anomaly Detection</strong></a>
-  — Semi-supervised anomaly detection for MQTT traffic using Isolation Forest.
-</p>
-<p align="left">
-  <a href="https://github.com/IdilHaqAlFarisi/ecosteps-web"><strong>Ecosteps</strong></a>
-  — A React and TypeScript frontend with a Go backend; deployment configuration is in
-  <a href="https://github.com/IdilHaqAlFarisi/ecosteps-infra-swarm">Ecosteps Infrastructure</a>.
+  Focused on software development, with interests in web applications, machine learning, and cybersecurity.
 </p>
 
 <h3 align="left">Technologies</h3>
