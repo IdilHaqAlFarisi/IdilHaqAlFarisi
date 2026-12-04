@@ -16,10 +16,6 @@
   <img src="https://skillicons.dev/icons?i=postgres,docker,git,github" height="35" />
 </p>
 
-<h3 align="left">Areas of Interest</h3>
-<p align="left">
-  Software Development · Web Development · Machine Learning · Cybersecurity · Technology
-</p>
 
 <h3 align="left">Connect With Me</h3>
 <p align="left">
