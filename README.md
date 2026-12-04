@@ -6,14 +6,19 @@
   Focused on software development, with interests in web applications, machine learning, and cybersecurity.
 </p>
 
-<h3 align="left">Technologies</h3>
+<h3 align="left">Tech Stack</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,go,ts,react,postgres,docker" height="35" />
+  <img src="https://skillicons.dev/icons?i=python,go,js,ts,react" height="35" />
+</p>
+
+<h3 align="left">Tools</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,docker,git,github" height="35" />
 </p>
 
 <h3 align="left">Areas of Interest</h3>
 <p align="left">
-  Cybersecurity · Network Intrusion Detection · Machine Learning · Web Development · DevOps
+  Software Development · Web Development · Machine Learning · Cybersecurity · Technology
 </p>
 
 <h3 align="left">Connect With Me</h3>
